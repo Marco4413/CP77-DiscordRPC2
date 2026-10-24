@@ -22,9 +22,9 @@ This new version is self-contained!
 
 ### Requirements
 
-- [RED4ext 1.29.1+](https://github.com/WopsS/RED4ext)
-- [redscript 0.5.31+](https://github.com/jac3km4/redscript)
-- [CET 1.37.0+](https://github.com/yamashi/CyberEngineTweaks)
+- [RED4ext 1.31.0+](https://github.com/WopsS/RED4ext)
+- [redscript 0.5.32+](https://github.com/jac3km4/redscript)
+- [CET 1.38.0+](https://github.com/yamashi/CyberEngineTweaks)
 
 ### Adding Translations
 
