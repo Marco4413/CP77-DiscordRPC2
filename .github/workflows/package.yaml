@@ -25,7 +25,7 @@ jobs:
       - name: Install Dependencies
         run: |
           curl -Lo premake5.zip ${{ env.PREMAKE_INSTALL_URL }}
-          unzip -o ./premake5.zip
+          7z x ./premake5.zip
       - name: Generate Project Files
         run: |
           ./premake5.exe configure
