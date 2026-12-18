@@ -5,42 +5,42 @@
 
 static RED4ext::TTypedClass<CP77RPC2::Bindings::DiscordRPC> g_DiscordRPCClass("CP77RPC2.DiscordRPC");
 
-void CP77RPC2::Bindings::DiscordRPC_IsRunning(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_IsRunning(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, const RED4ext::rtti::IType* aType)
 {
     aFrame->code++;
     if (aOut)
         *aOut = CP77RPC2::DiscordRPC::GetInstance()->IsRunning();
 }
 
-void CP77RPC2::Bindings::DiscordRPC_IsConnected(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_IsConnected(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, const RED4ext::rtti::IType* aType)
 {
     aFrame->code++;
     if (aOut)
         *aOut = CP77RPC2::DiscordRPC::GetInstance()->IsConnected();
 }
 
-void CP77RPC2::Bindings::DiscordRPC_IsOk(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_IsOk(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, const RED4ext::rtti::IType* aType)
 {
     aFrame->code++;
     if (aOut)
         *aOut = CP77RPC2::DiscordRPC::GetInstance()->IsOk();
 }
 
-void CP77RPC2::Bindings::DiscordRPC_GetLastRunCallbacksResult(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, int32_t* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_GetLastRunCallbacksResult(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, int32_t* aOut, const RED4ext::rtti::IType* aType)
 {
     aFrame->code++;
     if (aOut)
         *aOut = CP77RPC2::DiscordRPC::GetInstance()->GetLastRunCallbacksResult();
 }
 
-void CP77RPC2::Bindings::DiscordRPC_GetTime(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, uint64_t* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_GetTime(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, uint64_t* aOut, const RED4ext::rtti::IType* aType)
 {
     aFrame->code++;
     if (aOut)
         *aOut = std::chrono::duration_cast<std::chrono::seconds>(std::chrono::system_clock::now().time_since_epoch()).count();
 }
 
-void CP77RPC2::Bindings::DiscordRPC_UpdateActivity(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_UpdateActivity(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, const RED4ext::rtti::IType* aType)
 {
     DiscordActivity activity;
     RED4ext::GetParameter(aFrame, &activity);
@@ -51,7 +51,7 @@ void CP77RPC2::Bindings::DiscordRPC_UpdateActivity(RED4ext::IScriptable* aContex
         *aOut = retVal;
 }
 
-void CP77RPC2::Bindings::DiscordRPC_ClearActivity(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, int64_t a4)
+void CP77RPC2::Bindings::DiscordRPC_ClearActivity(RED4ext::IScriptable* aContext, RED4ext::CStackFrame* aFrame, bool* aOut, const RED4ext::rtti::IType* aType)
 {
     aFrame->code++;
 

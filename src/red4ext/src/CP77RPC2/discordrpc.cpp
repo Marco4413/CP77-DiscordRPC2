@@ -97,7 +97,7 @@ bool CP77RPC2::DiscordRPC::UpdateActivity(const Bindings::DiscordActivity& newAc
     discord::Activity dActivity{};
     dActivity.SetState(newActivity.State.c_str());
     dActivity.SetDetails(newActivity.Details.c_str());
-    
+
     if (newActivity.StartTimestamp != -1)
         dActivity.GetTimestamps().SetStart(newActivity.StartTimestamp);
     if (newActivity.EndTimestamp != -1)
